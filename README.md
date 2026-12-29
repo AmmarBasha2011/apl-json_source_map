@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة json_source_map للغة APL
 
 مكتبة json_source_map للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `json_source_map`.
